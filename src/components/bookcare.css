@@ -1,0 +1,5 @@
+.care-frame{isolation:isolate}
+/* 6s loop: each image zooms during its own 2s, then waits */
+@keyframes care-zoom{0%,33.333%,100%{transform:scale(1)}16.667%{transform:scale(1.08)}}
+.care-zoom{animation:care-zoom 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.care-zoom{animation:none}}

@@ -1,0 +1,17 @@
+.party{background:radial-gradient(circle at 50% 30%,#fff6e6,#fbdfae)}
+.rule{display:flex;align-items:center;justify-content:center;gap:1rem}
+.rule::before,.rule::after{content:'';width:6rem;border-top:2px solid #d69a27}
+@media(max-width:40rem){.rule::before,.rule::after{display:none}}
+.blend{mix-blend-mode:multiply;mask-image:radial-gradient(ellipse closest-side,#000 80%,transparent)}
+.balloon{position:absolute;width:4.5rem;height:5.6rem;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e0607a,#880a1d 65%);animation:sway 5s ease-in-out infinite}
+.balloon::after{content:'';position:absolute;top:100%;left:50%;height:5rem;border-left:1px solid #b9822a}
+.b2,.b3,.b5{background:radial-gradient(circle at 30% 30%,#ffe9a8,#d69a27 65%)}
+.b1{left:1%;top:4%}.b2{left:-1%;top:34%;animation-delay:-1.5s}.b3{left:4%;top:0;animation-delay:-3s}
+.b4{right:2%;top:8%;animation-delay:-2s}.b5{right:11%;top:3%;animation-delay:-4s}.b6{right:-1%;top:42%;animation-delay:-1s}
+@media(max-width:63.9rem){.balloon{scale:.6}.b2,.b6{display:none}}
+.twinkle{animation:twinkle 3s ease-in-out infinite}
+.pack{transition:transform .3s,box-shadow .3s}.pack:hover{transform:translateY(-5px);box-shadow:0 10px 24px #880a1d26}
+@keyframes sway{50%{transform:translateY(-14px) rotate(5deg)}}
+@keyframes twinkle{50%{opacity:.2;transform:scale(.7)}}
+@supports (animation-timeline:view()){.promise>:not(.paw),.pack{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
+@media(prefers-reduced-motion:reduce){.balloon,.twinkle,.pack,.promise *{animation:none!important;transition:none}}

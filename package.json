@@ -1,0 +1,4 @@
+{"name":"elite-pet-care","private":true,"type":"module",
+"scripts":{"dev":"vite","api":"node --env-file=.env server/index.js","build":"vite build","start":"npm run api"},
+"dependencies":{"express":"^4","lucide-react":"^0.468.0","react":"^18","react-dom":"^18","react-router-dom":"^6"},
+"devDependencies":{"vite":"^6","@vitejs/plugin-react":"^4","tailwindcss":"^4","@tailwindcss/vite":"^4"}}

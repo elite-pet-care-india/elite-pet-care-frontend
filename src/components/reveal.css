@@ -1,0 +1,16 @@
+/* space between sections: 40px on mobile, 72px on desktop */
+.page>section+section{margin-top:2.5rem}
+.page>section:not(.party){padding-block:0}
+.page>section+section:last-of-type{margin-bottom:1rem}
+#packages{padding-block:2rem 2.5rem}
+@media(min-width:64rem){.page>section+section{margin-top:4.5rem}#packages{padding-block:2.5rem 3rem}}
+
+/* turn off the older scroll effect so the two do not clash */
+#services,.promise>:not(.paw),.pack{animation:none!important}
+
+@media(prefers-reduced-motion:no-preference){
+ html:has(.party){scroll-behavior:smooth}
+ [data-reveal]>*{transition:opacity .6s ease,translate .6s ease,transform .3s,box-shadow .3s}
+ [data-reveal=out]>*{opacity:0;translate:0 24px}
+ [data-reveal]>*:focus-within{opacity:1;translate:none}
+}
