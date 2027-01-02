@@ -71,7 +71,14 @@ export default function Layout() {
 
           {user ? (
             <>
-              <span className="font-bold text-maroon">Hi, {user.name}</span>
+             <NavLink
+  to="/my-bookings"
+  className={({ isActive }) =>
+    `font-bold text-maroon ${isActive ? 'underline' : 'hover:underline'}`
+  }
+>
+  Hi, {user.name}
+</NavLink>
               {user.admin && link('/admin/dashboard', 'Dashboard')}
               <button
                 type="button"
@@ -95,19 +102,49 @@ export default function Layout() {
         <Outlet />
       </main>
 
-      <footer className="bg-maroon p-8 text-center text-white">
-        <p className="text-2xl">Elite Pet Care India · International Pet Groomer</p>
-        <p>
-          {contact.phone} · {contact.email} · {contact.address}
-        </p>
-        <p>
-          {contact.instagram ? (
-            <a href={contact.instagram}>Instagram</a>
-          ) : (
-            '[Instagram Profile]'
-          )}
-        </p>
-      </footer>
+<footer className="bg-maroon p-8 text-center text-white">
+  <p className="text-2xl">Elite Pet Care India · International Pet Groomer</p>
+
+  <p className="mt-1">
+    <a href={`tel:${contact.phone}`} className="hover:text-gold">
+      {contact.phone}
+    </a>{' '}
+    ·{' '}
+    <a href={`mailto:${contact.email}`} className="hover:text-gold">
+      {contact.email}
+    </a>
+  </p>
+
+  <p className="mx-auto mt-1 max-w-2xl text-sm text-white/90">
+    {contact.address}
+  </p>
+
+  <p className="mt-2">
+    <a
+      href={contact.instagram}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="underline hover:text-gold"
+    >
+      Follow us on Instagram
+    </a>
+  </p>
+
+  <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm">
+    <Link to="/policies/privacy-policy" className="underline hover:text-gold">
+      Privacy Policy
+    </Link>
+    <Link to="/policies/terms-conditions" className="underline hover:text-gold">
+      Terms & Conditions
+    </Link>
+    <Link to="/policies/refund-policy" className="underline hover:text-gold">
+      Refund & Cancellation
+    </Link>
+    <Link to="/policies/service-policy" className="underline hover:text-gold">
+      Service Policy
+    </Link>
+  </div>
+</footer>
     </>
   )
 }

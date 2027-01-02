@@ -1,11 +1,15 @@
 const l = (s) => s.split('|')
 
 export const contact = {
-  phone: import.meta.env.VITE_PHONE || '[Phone Number]',
-  email: import.meta.env.VITE_EMAIL || '[Email Address]',
-  address: import.meta.env.VITE_ADDRESS || '[Business Address]',
-  instagram: import.meta.env.VITE_INSTAGRAM_URL || '',
-  whatsapp: import.meta.env.VITE_WHATSAPP_NUMBER || '',
+  phone: import.meta.env.VITE_PHONE || '+91 98849 80332',
+  email: import.meta.env.VITE_EMAIL || 'elitepetcareindiapetgrooming@gmail.com',
+  address:
+    import.meta.env.VITE_ADDRESS ||
+    'No 11, Thattankulam Road, Madhavaram, Chennai - 600060, Tamil Nadu, India',
+  instagram:
+    import.meta.env.VITE_INSTAGRAM_URL ||
+    'https://www.instagram.com/elite_pet_care_india',
+  whatsapp: import.meta.env.VITE_WHATSAPP_NUMBER || '919884980332',
 }
 
 export const groomingServices = [] // add names here to turn the text box into a dropdown

@@ -44,11 +44,11 @@ export default function Home() {
               Explore Our Services <ArrowRight size={18} />
             </a>
             <Link
-              to="/about"
-              className="inline-flex items-center gap-2 rounded-full border border-maroon/50 px-5 py-2"
-            >
-              <Play className="text-maroon" /> Watch Our Story
-            </Link>
+  to="/our-story"
+  className="inline-flex items-center gap-2 rounded-full border border-maroon/50 px-5 py-2"
+>
+  <Play className="text-maroon" /> Watch Our Story
+</Link>
           </div>
         </div>
         <img

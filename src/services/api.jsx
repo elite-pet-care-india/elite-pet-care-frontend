@@ -1,11 +1,11 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import { services } from '../data/services'
 
-// Use full backend URL in production (Render), relative /api locally
 const API_BASE =
   import.meta.env.VITE_API_URL ||
   (import.meta.env.DEV ? '' : 'https://elite-pet-care-backend.onrender.com')
 
+  
 export async function api(url, method = 'GET', body) {
   const r = await fetch(API_BASE + '/api' + url, {
     method,
